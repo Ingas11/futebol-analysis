@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Imagens de terceiros (FotMob/clubes) - recriar com descarregar_imagens.py
+projetos/*/dados/fotos/
+projetos/*/dados/emblemas/
+
+# Ficheiros auxiliares
+projetos/*/output/*_web.html
+~$*.xlsx
+.DS_Store
+Thumbs.db
