@@ -23,8 +23,8 @@ Cada projeto parte de uma pergunta concreta de recrutamento e responde-lhe com d
 ## Como correr
 
 ```bash
-git clone https://github.com/Ingas11/analise-desportiva.git
-cd analise-desportiva
+git clone https://github.com/Ingas11/futebol-analysis.git
+cd futebol-analysis
 pip install -r requirements.txt
 
 cd projetos/01-subtmaxi
@@ -36,7 +36,7 @@ python gerar_html.py            # página web interativa
 ## Estrutura
 
 ```
-analise-desportiva/
+futebol-analysis/
 ├── projetos/
 │   ├── 00-modelo-scouting/   # modelo genérico com dados fictícios
 │   ├── 02-analise-jogos/     # agente que analisa jogos (/analisar-jogo)
