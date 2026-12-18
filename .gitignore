@@ -14,3 +14,6 @@ projetos/*/output/*_web.html
 ~$*.xlsx
 .DS_Store
 Thumbs.db
+
+# Páginas descarregadas para a análise de jogos (cache)
+projetos/02-analise-jogos/dados/cache/

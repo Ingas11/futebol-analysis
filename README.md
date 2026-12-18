@@ -9,6 +9,7 @@ Cada projeto parte de uma pergunta concreta de recrutamento e responde-lhe com d
 
 | # | Projeto | Pergunta | Destaques |
 |---|---|---|---|
+| 02 | [**Análise de jogos**](projetos/02-analise-jogos/) | Como se decidiu, ou pode decidir, um jogo? | Agente no Claude Code (`/analisar-jogo`) · xG, momento e mapa de remates · antevisões com duelos-chave |
 | 01 | [**SUBTMAXI**](projetos/01-subtmaxi/) | Quem pode substituir Maxi Araújo no Sporting CP? | Modelo de semelhança + qualidade + viabilidade · base de dados estilo Football Manager · rede no relvado · radares |
 | 00 | [Modelo de scouting](projetos/00-modelo-scouting/) | Ponto de partida reutilizável para novas análises | Pipeline com dados de exemplo: filtros → percentis → semelhança → ranking → radar |
 
@@ -38,6 +39,7 @@ python gerar_html.py            # página web interativa
 analise-desportiva/
 ├── projetos/
 │   ├── 00-modelo-scouting/   # modelo genérico com dados fictícios
+│   ├── 02-analise-jogos/     # agente que analisa jogos (/analisar-jogo)
 │   └── 01-subtmaxi/          # substitutos para Maxi Araújo
 │       ├── dados/            # CSV recolhido do FotMob
 │       ├── output/           # imagens, Excel, HTML, ranking
